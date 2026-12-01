@@ -13207,7 +13207,7 @@
     "nextadasouth": "223, F, M",
     "redundant": 0,
     "busconnections": "Q102; Red Bus",
-    "alternativeroute": "If you are on the street: \nUse the elevator at other of mezzanine to take a Manhattan-bound train to Lexington Av/63 St. Use elevator to transfer to a Queens-bound train. Or, exit faregate and take an Astoria-bound Q102 (452 Main St) to 41 Av and 21 St for the 21 St-Queensbridge Station. \n\nIf you are on the platform: \nTake a Queens-bound train to 21 St-Queensbridge and use elevators to transfer to a Manhattan-bound train to Roosevelt Island Station."
+    "alternativeroute": "If you are on the street: \nTake a Manhattan-bound train to Lexington Av/63 St and transfer to a Queens-bound train.\n\nIf you are on the platform: \nTake a Queens-bound train to 21 St-Queensbridge and transfer to a Manhattan-bound train to Roosevelt Island."
   },
   {
     "station": "Roosevelt Island",
@@ -13228,7 +13228,7 @@
     "nextadasouth": "223, F, M",
     "redundant": 0,
     "busconnections": "Q102; Red Bus",
-    "alternativeroute": "If you are on the street: \nUse elevator at other end of mezzanine to take a Queens-bound train to 21 St-Queensbridge. Use elevators to transfer to a Manhattan-bound train. Or, exit faregate and take an Astoria-bound Q102 (452 Main St) to 41 Av and 21 St for the 21 St-Queensbridge Station. \n\nIf you are on the platform: \nTake a Manhattan-bound train to Lexington Av/63 St.  Use elevator to transfer to a Queens-bound train to Roosevelt Island Station."
+    "alternativeroute": "If you are on the street: \nTake a Queens-bound train to 21 St-Queensbridge and transfer to a Manhattan-bound train.\n\nIf you are on the platform: \nTake a Manhattan-bound train to Lexington Av/63 St and then transfer to a Queens-bound train to Roosevelt Island."
   },
   {
     "station": "Roosevelt Island",
