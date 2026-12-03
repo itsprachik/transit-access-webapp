@@ -1,5 +1,7 @@
 import type { NextApiRequest, NextApiResponse } from "next";
 import { supabase } from "@/lib/supabase";
+import fs from "fs";
+import path from "path";
 
 export default async function handler(
   req: NextApiRequest,
@@ -9,8 +11,20 @@ export default async function handler(
     return res.status(405).end();
   }
 
+  // In dev, preview system alerts straight from the local JSON file instead of the live DB —
+  // editing ta_alerts.json and refreshing shows the result immediately, with no reseed and no
+  // risk of touching what's actually live on the real site.
+  const localSystemAlerts =
+    process.env.NODE_ENV === "development"
+      ? JSON.parse(fs.readFileSync(path.join(process.cwd(), "src/resources/ta_alerts.json"), "utf8")).filter(
+          (a: Record<string, unknown>) => a.text,
+        )
+      : null;
+
   const [systemAlerts, stationAlerts] = await Promise.all([
-    supabase.from("alerts").select("*").eq("active", true),
+    localSystemAlerts
+      ? Promise.resolve({ data: localSystemAlerts, error: null })
+      : supabase.from("alerts").select("*").eq("active", true),
     supabase.from("station_alerts").select("*").eq("active", true),
   ]);
 

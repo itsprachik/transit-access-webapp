@@ -183,7 +183,7 @@
     "elevatorsgtfsstopid": "621",
     "elevatormrn": "392",
     "stationcomplexid": "392",
-    "nextadanorth": "373, 6 / 390, 4 / 434, 5",
+    "nextadanorth": "373, 6 / 390, 4 / 435, 5",
     "nextadasouth": "401, 6 / 402, 4, 5",
     "redundant": 0,
     "busconnections": "M35, M60 SBS, M100, M101, M103, Bx15, M98 (weekdays only; southbound along Park Avenue; northbound along Third Avenue); Metro-North Railroad",
@@ -204,7 +204,7 @@
     "elevatorsgtfsstopid": "621",
     "elevatormrn": "392",
     "stationcomplexid": "392",
-    "nextadanorth": "373, 6 / 390, 4 / 434, 5",
+    "nextadanorth": "373, 6 / 390, 4 / 435, 5",
     "nextadasouth": "401, 6 / 402, 4, 5",
     "redundant": 0,
     "busconnections": "M35, M60 SBS, M100, M101, M103, Bx15, M98 (weekdays only; southbound along Park Avenue; northbound along Third Avenue); Metro-North Railroad",
@@ -225,7 +225,7 @@
     "elevatorsgtfsstopid": "224",
     "elevatormrn": "438",
     "stationcomplexid": "438",
-    "nextadanorth": "434, 2",
+    "nextadanorth": "435, 2",
     "nextadasouth": "310, 2",
     "redundant": 0,
     "busconnections": "M7, M102, Bx33",
@@ -246,7 +246,7 @@
     "elevatorsgtfsstopid": "224",
     "elevatormrn": "438",
     "stationcomplexid": "438",
-    "nextadanorth": "434, 2",
+    "nextadanorth": "435, 2",
     "nextadasouth": "310, 2",
     "redundant": 0,
     "busconnections": "M7, M102, Bx33",
@@ -754,7 +754,7 @@
     "nextadasouth": "153, B, D",
     "redundant": 0,
     "busconnections": "Bx1, Bx1 LTD, Bx2, BxM4, Bx6, Bx6 SBS, Bx13, Bx32.",
-    "alternativeroute": "All elevators in this station are out of service for replacement. \nRead on for travel alternatives:\n\nFor easiest Manhattan-bound service, use nearby Metro-North station. Present Reduced-Fare MetroCard or OMNY card to conductors at Metro-North station Yankees-East 153 St for free out of system transfer. Travel south on River Av to 157 St, walk west on 157 St to the Metro North station. Travel to 125 St or Grand Central and continue your journey. \n\nFor Bedford Park Blvd-bound B/D, take a Hunts Pt-bound Bx6 Local bus (161 St and River Av) to Concourse Village E (Morris Av). Transfer to a Kingsbridge-bound Bx32 bus and take it to Jerome Av and Kingsbridge Rd for B or D.\n\nFor Woodlawn-bound 4, elevators are also out of service at Fordham Rd 4 station. Instead, take a Riverdale-bound Bx1 or Bx1 LTD, or a Kingsbridge-bound Bx2 from Grand Concourse/E 170 St to your destination. You can also transfer to the Bx32, which runs on Jerome Av, at 175 St and Walton Av (just west of Grand Concourse)."
+    "alternativeroute": "For Norwood-bound B/D, take the Manhattan-bound B or D to 125 St, then transfer to the Norwood/Bronx-bound B or D.\n\nFor access to street from Norwood-bound B/D platform, take the Norwood-bound B or D to Tremont Av, then transfer to the Manhattan-bound B or D and get off at 161 St-Yankee Stadium."
   },
   {
     "station": "161 St-Yankee Stadium",
@@ -775,7 +775,7 @@
     "nextadasouth": "153, B, D",
     "redundant": 0,
     "busconnections": "Bx1, Bx1 LTD, Bx2, BxM4, Bx6, Bx6 SBS, Bx13, Bx32.",
-    "alternativeroute": "All elevators in this station are out of service for replacement. \nRead on for travel alternatives:\n\nFor easiest Manhattan-bound service, use nearby Metro-North station. Present Reduced-Fare MetroCard or OMNY card to conductors at Metro-North station Yankees-East 153 St for free out of system transfer. Travel south on River Av to 157 St, walk west on 157 St to the Metro North station. Travel to 125 St or Grand Central and continue your journey. \n\nFor Bedford Park Blvd-bound B/D, take a Hunts Pt-bound Bx6 Local bus (161 St and River Av) to Concourse Village E (Morris Av). Transfer to a Kingsbridge-bound Bx32 bus and take it to Jerome Av and Kingsbridge Rd for B or D.\n\nFor Woodlawn-bound 4, elevators are also out of service at Fordham Rd 4 station. Instead, take a Riverdale-bound Bx1 or Bx1 LTD, or a Kingsbridge-bound Bx2 from Grand Concourse/E 170 St to your destination. You can also transfer to the Bx32, which runs on Jerome Av, at 175 St and Walton Av (just west of Grand Concourse)."
+    "alternativeroute": "For Manhattan-bound B/D, take the Norwood-bound B or D to Tremont Av, then transfer to the Manhattan-bound B or D.\n \nFor street access from the Manhattan-bound B/D platform, take the Manhattan-bound B/D to 125 St, then transfer to the Bronx-bound B or D and get off at 161 St-Yankee Stadium."
   },
   {
     "station": "161 St-Yankee Stadium",
@@ -796,7 +796,7 @@
     "nextadasouth": "390, 4",
     "redundant": 0,
     "busconnections": "Bx6, Bx6 SBS, Bx13",
-    "alternativeroute": "To access street level: Take a Manhattan-bound 4 to 125 St. Use elevators to transfer to a Bronx-bound 6. Exit at Hunts Point Av and transfer to a Washington Heights-bound Bx6-SBS bus to E 161 St and River Av.\n\nTo access B/D service: Take a Manhattan-bound 4 to 125 St. Use elevators to transfer to a Bronx-bound 4. Exit at 170 St and then proceed east to Grand Concourse. Take a Riverdale-bound Bx1 or Kingsbridge Heights-bound Bx2 to Tremont Av for access to BD service."
+    "alternativeroute": "To access street level: Take a Manhattan-bound 4 to 149 St-Hostos. Exit the station and go to the Grand Concourse/149 St bus stop (in front of USPS), then take a Riverdale-bound Bx1 or Kingsbridge-bound Bx2 to Grand Concourse/161 St. Go 3 blocks west on 161 St for River Av.\n\nTo access B/D service: Follow directions to access street level, then go to lower level of 161 St-Yankee Stadium for B/D service.\n\nTo access Manhattan-bound 4 service: Take a Woodlawn-bound 4 to 170 St, then transfer to a Manhattan-bound 4."
   },
   {
     "station": "161 St-Yankee Stadium",
@@ -817,7 +817,7 @@
     "nextadasouth": "390, 4",
     "redundant": 0,
     "busconnections": "Bx6, Bx6 SBS, Bx13",
-    "alternativeroute": "To access street level: Take a Woodlawn-bound 4 to 170 St. Exit station and proceed east to Grand Concourse. Then, take a Mott Haven-bound Bx1 or Bx2 bus to Grand Concourse and E 161 St.\n\nTo access B/D service: Take a Woodlawn-bound 4 to 170 St. Exit station and proceed east to Grand Concourse. Then, take a Riverdale-bound Bx1 or Kingsbridge Heights-bound Bx2 to Tremont Av for access to BD service."
+    "alternativeroute": "To access street level: Take a Woodlawn-bound 4 to 170 St. Exit station and proceed east to Grand Concourse. Then, take a Mott Haven-bound Bx1 or Bx2 bus to Grand Concourse and E 161 St.\n\nTo access B/D service: Take a Woodlawn-bound 4 to 170 St. Exit station and proceed east to Grand Concourse. Then, take a Riverdale-bound Bx1 or Kingsbridge Heights-bound Bx2 to Tremont Av for access to BD service.\n\nTo access 4 service: Go 3 blocks east along 161 St to Grand Concourse. Take a Mott Haven-bound Bx1 or Bx2 from Grand Concourse/E 161 St (in front of Bronx Borough Hall) to Grand Concourse/E 149 St. Then, take the 4 train at 149 St-Hostos station."
   },
   {
     "station": "161 St-Yankee Stadium",
@@ -838,7 +838,7 @@
     "nextadasouth": "153, B, D / 390, 4",
     "redundant": 0,
     "busconnections": "Bx6, Bx6 SBS, Bx13/Bx1, Bx1 LTD, Bx2, BxM4, Bx6, Bx6 SBS, Bx13, Bx32.",
-    "alternativeroute": "All elevators in this station are out of service for replacement. Read on for alternatives:\n\nFor Manhattan-bound service: Reduced-Fare MetroCard/OMNY holders may ride Metro-north between the nearby Yankees-E 153 St station and Grand Central at no additional charge. You must present your Reduced-Fare MetroCard or Reduced-Fare OMNY card to the conductor to use this service. To access the Yankees-E 153 St station, travel south on River Av to 157 St and proceed west to the station. Take a Grand Central-bound train and transfer at 125 St or Grand Central for onward subway service.\n\nFor B/D: Proceed east along 161 St to Grand Concourse. Take a Riverdale-bound Bx1 or Kingsbridge Heights-bound Bx2 bus to Tremont Av for B/D service in both directions.\n\nFor Woodlawn-bound 4 stations: Proceed east along 161 St to Grand Concourse and take a Riverdale-bound Bx1 or a Kingsbridge Heights-bound Bx2. Exit at 170 St for the 170 St 4 station, at Fordham Rd for the Fordham Rd 4 station (Note: all elevators at this station are also out of service for replacement), or at Jerome Av for the Mosholu Pkwy 4 station. Accessible Manhattan-bound 4 service is also available at 170 St and Mosholu Pkwy. "
+    "alternativeroute": "For Manhattan-bound service: Reduced-Fare MetroCard/OMNY holders may ride Metro-north between the nearby Yankees-E 153 St station and Grand Central at no additional charge. You must present your Reduced-Fare MetroCard or Reduced-Fare OMNY card to the conductor to use this service. To access the Yankees-E 153 St station, travel south on River Av to 157 St and proceed west to the station. Take a Grand Central-bound train and transfer at 125 St or Grand Central for onward subway service.\n\nFor B/D: Proceed east along 161 St to Grand Concourse. Take a Riverdale-bound Bx1 or Kingsbridge Heights-bound Bx2 bus to Tremont Av for B/D service in both directions.\n\nFor Woodlawn-bound 4 stations: Proceed east along 161 St to Grand Concourse and take a Riverdale-bound Bx1 or a Kingsbridge Heights-bound Bx2. Exit at 170 St for the 170 St 4 station, at Fordham Rd for the Fordham Rd 4 station, or at Jerome Av for the Mosholu Pkwy 4 station. Accessible Manhattan-bound 4 service is also available at 170 St and Mosholu Pkwy."
   },
   {
     "station": "168 St",
@@ -1562,7 +1562,7 @@
     "equipmenttype": "ES",
     "serving": "mezzanine to 21 St & 41 Ave (NE corner)",
     "ADA": "N",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "Mezzanine to 21 St & 41 Ave (NE corner).",
     "linesservedbyelevator": "F/M",
@@ -1604,7 +1604,7 @@
     "equipmenttype": "ES",
     "serving": "21 St & 41 Ave (NE corner) to mezzanine",
     "ADA": "N",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "21 St & 41 Ave (NE corner) to mezzanine.",
     "linesservedbyelevator": "F/M",
@@ -3860,7 +3860,7 @@
     "stationcomplexid": "601",
     "nextadanorth": "115, L",
     "nextadasouth": "117, L",
-    "redundant": 0,
+    "redundant": 1,
     "busconnections": "",
     "alternativeroute": "If you are on the L platform: Use EL609 (follow signage for uptown F/M) and EL611 to exit the station. For 1/2/3 and downtown F/M, cross 6 Av and re-enter the station using EL612.\n\nIf you are on the lower mezzanine: Exit the station. Cross 6 Av and use EL611 to re-enter the station for L service."
   },
@@ -3944,7 +3944,7 @@
     "stationcomplexid": "601",
     "nextadanorth": "115, L",
     "nextadasouth": "117, L",
-    "redundant": 0,
+    "redundant": 1,
     "busconnections": "",
     "alternativeroute": "If you are on the lower mezzanine: Exit the station. Cross 6 Av and use EL612 to re-enter the station for L service.\nIf you are on the L platform: Use EL610 (follow signage for 1/2/3 and downtown F/M) and EL612 to exit the station. For     uptown F/M, take a downtown F/M to W 4 St - Washington Sq and transfer to an uptown F/M. "
   },
@@ -5783,7 +5783,7 @@
     "equipmenttype": "EL",
     "serving": "mezzanine to B/Q platform for service in both directions",
     "ADA": "Y",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "Mezzanine to B/Q platform",
     "linesservedbyelevator": "B/Q",
@@ -5804,7 +5804,7 @@
     "equipmenttype": "EL",
     "serving": "Manhattan-bound 2/3 platform to mezzanine for access to rest of complex",
     "ADA": "Y",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "Mezzanine to Manhattan-bound 2/3",
     "linesservedbyelevator": "B/Q/2/3",
@@ -12062,7 +12062,7 @@
     "equipmenttype": "ES",
     "serving": "downtown platform to lower mezzanine for Lexington Ave & 63 St exit",
     "ADA": "N",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "Downtown platform to lower mezzanine for 63 St & Lexington Av exit.",
     "linesservedbyelevator": "F/M",
@@ -12104,7 +12104,7 @@
     "equipmenttype": "ES",
     "serving": "lower mezzanine to intermediate mezzanine for Lexington Ave & 63 St exit",
     "ADA": "N",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "Lower mezzanine to intermediate mezzanine for 63 St & Lexington Av exit.",
     "linesservedbyelevator": "F/M",
@@ -13207,7 +13207,7 @@
     "nextadasouth": "223, F, M",
     "redundant": 0,
     "busconnections": "Q102; Red Bus",
-    "alternativeroute": "If you are on the street: \nUse the elevator at other of mezzanine to take a Manhattan-bound train to Lexington Av/63 St. Use elevator to transfer to a Queens-bound train. Or, exit faregate and take an Astoria-bound Q102 (452 Main St) to 41 Av and 21 St for the 21 St-Queensbridge Station. \n\nIf you are on the platform: \nTake a Queens-bound train to 21 St-Queensbridge and use elevators to transfer to a Manhattan-bound train to Roosevelt Island Station."
+    "alternativeroute": "If you are on the street: \nTake a Manhattan-bound train to Lexington Av/63 St and transfer to a Queens-bound train.\n\nIf you are on the platform: \nTake a Queens-bound train to 21 St-Queensbridge and transfer to a Manhattan-bound train to Roosevelt Island."
   },
   {
     "station": "Roosevelt Island",
@@ -13228,7 +13228,7 @@
     "nextadasouth": "223, F, M",
     "redundant": 0,
     "busconnections": "Q102; Red Bus",
-    "alternativeroute": "If you are on the street: \nUse elevator at other end of mezzanine to take a Queens-bound train to 21 St-Queensbridge. Use elevators to transfer to a Manhattan-bound train. Or, exit faregate and take an Astoria-bound Q102 (452 Main St) to 41 Av and 21 St for the 21 St-Queensbridge Station. \n\nIf you are on the platform: \nTake a Manhattan-bound train to Lexington Av/63 St.  Use elevator to transfer to a Queens-bound train to Roosevelt Island Station."
+    "alternativeroute": "If you are on the street: \nTake a Queens-bound train to 21 St-Queensbridge and transfer to a Manhattan-bound train.\n\nIf you are on the platform: \nTake a Manhattan-bound train to Lexington Av/63 St and then transfer to a Queens-bound train to Roosevelt Island."
   },
   {
     "station": "Roosevelt Island",
@@ -13574,7 +13574,7 @@
     "equipmenttype": "ES",
     "serving": "intermediate mezzanine to 9th St & Smith St (NE corner)",
     "ADA": "N",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "Street to intermediate mezzanine",
     "linesservedbyelevator": "F/G",
@@ -13595,7 +13595,7 @@
     "equipmenttype": "ES",
     "serving": "intermediate mezzanine to upper mezzanine",
     "ADA": "N",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "Intermediate mezzanine to upper mezzanine",
     "linesservedbyelevator": "F/G",
@@ -13616,7 +13616,7 @@
     "equipmenttype": "ES",
     "serving": "9th St & Smith St (NE corner) to intermediate mezzanine",
     "ADA": "N",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "Street to intermediate mezzanine",
     "linesservedbyelevator": "F/G",
@@ -13637,7 +13637,7 @@
     "equipmenttype": "ES",
     "serving": "upper mezzanine to intermediate mezzanine",
     "ADA": "N",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "Upper mezzanine to intermediate mezzanine",
     "linesservedbyelevator": "F/G",
