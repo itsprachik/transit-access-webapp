@@ -49,6 +49,22 @@
     ]
   },
   {
+    "equipment_code": "EL119",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.937515,
+      40.853027
+    ]
+  },
+  {
+    "equipment_code": "EL251",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.980515,
+      40.762302
+    ]
+  },
+  {
     "equipment_code": "EL366",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -65,14 +81,6 @@
     ]
   },
   {
-    "equipment_code": "EL437",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.84475,
-      40.72146
-    ]
-  },
-  {
     "equipment_code": "EL157X",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -81,27 +89,35 @@
     ]
   },
   {
-    "equipment_code": "EL163",
+    "equipment_code": "EL361",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.887566,
-      40.87826
+      -73.97447,
+      40.589268
     ]
   },
   {
-    "equipment_code": "EL354",
+    "equipment_code": "EL147",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.97484,
-      40.58863
+      -73.91642,
+      40.864727
     ]
   },
   {
-    "equipment_code": "EL264",
+    "equipment_code": "EL746",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.95872,
-      40.76855
+      -74.02848,
+      40.622566
+    ]
+  },
+  {
+    "equipment_code": "EL401",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.96526,
+      40.764324
     ]
   },
   {
@@ -113,11 +129,11 @@
     ]
   },
   {
-    "equipment_code": "EL479",
+    "equipment_code": "EL264",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.93971,
-      40.75093
+      -73.95872,
+      40.76855
     ]
   },
   {
@@ -129,19 +145,19 @@
     ]
   },
   {
-    "equipment_code": "EL119",
+    "equipment_code": "EL216",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.937515,
-      40.853027
+      -73.99112,
+      40.750484
     ]
   },
   {
-    "equipment_code": "EL401",
+    "equipment_code": "EL464",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.96526,
-      40.764324
+      -73.91724,
+      40.770996
     ]
   },
   {
@@ -161,14 +177,6 @@
     ]
   },
   {
-    "equipment_code": "EL522",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.86072,
-      40.833374
-    ]
-  },
-  {
     "equipment_code": "EL165",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -185,11 +193,11 @@
     ]
   },
   {
-    "equipment_code": "EL425",
+    "equipment_code": "EL110",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.86939,
-      40.749313
+      -73.93347,
+      40.84944
     ]
   },
   {
@@ -198,22 +206,6 @@
     "coords": [
       -73.984886,
       40.75503
-    ]
-  },
-  {
-    "equipment_code": "EL424",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.81967,
-      40.70977
-    ]
-  },
-  {
-    "equipment_code": "EL343",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.87186,
-      40.675446
     ]
   },
   {
@@ -230,22 +222,6 @@
     "coords": [
       -73.903114,
       40.74572
-    ]
-  },
-  {
-    "equipment_code": "EL305",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.97796,
-      40.68456
-    ]
-  },
-  {
-    "equipment_code": "EL719",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.00781,
-      40.71021
     ]
   },
   {
@@ -273,19 +249,11 @@
     ]
   },
   {
-    "equipment_code": "EL395",
+    "equipment_code": "EL613",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.94176,
-      40.7008
-    ]
-  },
-  {
-    "equipment_code": "EL406",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.942215,
-      40.75408
+      -73.99886,
+      40.73823
     ]
   },
   {
@@ -297,22 +265,6 @@
     ]
   },
   {
-    "equipment_code": "EL432",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.78338,
-      40.712814
-    ]
-  },
-  {
-    "equipment_code": "EL771",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.89905,
-      40.664864
-    ]
-  },
-  {
     "equipment_code": "EL383",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -321,11 +273,11 @@
     ]
   },
   {
-    "equipment_code": "EL148",
+    "equipment_code": "EL706",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.92123,
-      40.86791
+      -73.98751,
+      40.6923
     ]
   },
   {
@@ -345,51 +297,11 @@
     ]
   },
   {
-    "equipment_code": "EL742",
+    "equipment_code": "EL130",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.00391,
-      40.712627
-    ]
-  },
-  {
-    "equipment_code": "EL215",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.99075,
-      40.750538
-    ]
-  },
-  {
-    "equipment_code": "EL363",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.99553,
-      40.647842
-    ]
-  },
-  {
-    "equipment_code": "EL111",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.94011,
-      40.840965
-    ]
-  },
-  {
-    "equipment_code": "EL218",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.99024,
-      40.73498
-    ]
-  },
-  {
-    "equipment_code": "EL256X",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.84382,
-      40.75401
+      -73.91776,
+      40.81625
     ]
   },
   {
@@ -401,11 +313,59 @@
     ]
   },
   {
-    "equipment_code": "EL615",
+    "equipment_code": "EL125",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.99998,
-      40.73879
+      -73.937096,
+      40.8043
+    ]
+  },
+  {
+    "equipment_code": "EL510",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.9058,
+      40.849926
+    ]
+  },
+  {
+    "equipment_code": "EL370",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.98115,
+      40.688667
+    ]
+  },
+  {
+    "equipment_code": "EL497",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.754074,
+      40.60464
+    ]
+  },
+  {
+    "equipment_code": "EL101",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.92735,
+      40.818375
+    ]
+  },
+  {
+    "equipment_code": "EL218",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.99024,
+      40.73498
+    ]
+  },
+  {
+    "equipment_code": "EL367",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.97454,
+      40.58976
     ]
   },
   {
@@ -433,11 +393,11 @@
     ]
   },
   {
-    "equipment_code": "EL193",
+    "equipment_code": "EL321",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.85747,
-      40.893284
+      -73.95032,
+      40.650806
     ]
   },
   {
@@ -489,6 +449,14 @@
     ]
   },
   {
+    "equipment_code": "EL214",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.991325,
+      40.750404
+    ]
+  },
+  {
     "equipment_code": "EL179",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -497,11 +465,19 @@
     ]
   },
   {
-    "equipment_code": "EL428",
+    "equipment_code": "EL781",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.93781,
-      40.748768
+      -73.95027,
+      40.71406
+    ]
+  },
+  {
+    "equipment_code": "EL132",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.925705,
+      40.827766
     ]
   },
   {
@@ -521,43 +497,11 @@
     ]
   },
   {
-    "equipment_code": "EL14X",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.01103,
-      40.710667
-    ]
-  },
-  {
-    "equipment_code": "EL730",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.012886,
-      40.701817
-    ]
-  },
-  {
-    "equipment_code": "EL714X",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.00919,
-      40.71018
-    ]
-  },
-  {
     "equipment_code": "EL409",
     "elevator_or_escalator": "Elevator",
     "coords": [
       -73.816444,
       40.701427
-    ]
-  },
-  {
-    "equipment_code": "EL191",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.89411,
-      40.866096
     ]
   },
   {
@@ -569,11 +513,11 @@
     ]
   },
   {
-    "equipment_code": "EL137",
+    "equipment_code": "EL219",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.86773,
-      40.856598
+      -73.99017,
+      40.734615
     ]
   },
   {
@@ -585,6 +529,14 @@
     ]
   },
   {
+    "equipment_code": "EL513",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.84296,
+      40.83999
+    ]
+  },
+  {
     "equipment_code": "EL118",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -593,19 +545,19 @@
     ]
   },
   {
-    "equipment_code": "EL321",
+    "equipment_code": "EL193",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.95032,
-      40.650806
+      -73.85747,
+      40.893284
     ]
   },
   {
-    "equipment_code": "EL345",
+    "equipment_code": "EL127",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.929855,
-      40.679478
+      -73.89301,
+      40.82389
     ]
   },
   {
@@ -614,6 +566,14 @@
     "coords": [
       -73.96422,
       40.67207
+    ]
+  },
+  {
+    "equipment_code": "EL198",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.84603,
+      40.86987
     ]
   },
   {
@@ -657,11 +617,27 @@
     ]
   },
   {
-    "equipment_code": "EL192",
+    "equipment_code": "EL785",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.85748,
-      40.89358
+      -73.94056,
+      40.712048
+    ]
+  },
+  {
+    "equipment_code": "EL724X",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.009155,
+      40.710026
+    ]
+  },
+  {
+    "equipment_code": "EL316",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.00488,
+      40.712616
     ]
   },
   {
@@ -689,11 +665,27 @@
     ]
   },
   {
+    "equipment_code": "EL427",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.86935,
+      40.74918
+    ]
+  },
+  {
     "equipment_code": "EL722",
     "elevator_or_escalator": "Elevator",
     "coords": [
       -74.00741,
       40.710083
+    ]
+  },
+  {
+    "equipment_code": "EL191",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.89411,
+      40.866096
     ]
   },
   {
@@ -721,19 +713,11 @@
     ]
   },
   {
-    "equipment_code": "EL282",
+    "equipment_code": "EL757",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.98102,
-      40.7643
-    ]
-  },
-  {
-    "equipment_code": "EL320",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.95015,
-      40.650864
+      -73.96423,
+      40.672066
     ]
   },
   {
@@ -745,11 +729,19 @@
     ]
   },
   {
-    "equipment_code": "EL328",
+    "equipment_code": "EL479",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.99566,
-      40.72509
+      -73.93971,
+      40.75093
+    ]
+  },
+  {
+    "equipment_code": "EL333",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.00115,
+      40.73138
     ]
   },
   {
@@ -758,6 +750,14 @@
     "coords": [
       -73.894035,
       40.86623
+    ]
+  },
+  {
+    "equipment_code": "EL467",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.91759,
+      40.770443
     ]
   },
   {
@@ -777,11 +777,27 @@
     ]
   },
   {
-    "equipment_code": "EL117",
+    "equipment_code": "EL397",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.93734,
-      40.852825
+      -73.91194,
+      40.699646
+    ]
+  },
+  {
+    "equipment_code": "EL173",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.87414,
+      40.841682
+    ]
+  },
+  {
+    "equipment_code": "EL743",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.0039,
+      40.712627
     ]
   },
   {
@@ -793,11 +809,11 @@
     ]
   },
   {
-    "equipment_code": "EL465",
+    "equipment_code": "EL520",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.91761,
-      40.770184
+      -73.95452,
+      40.82141
     ]
   },
   {
@@ -825,14 +841,6 @@
     ]
   },
   {
-    "equipment_code": "EL123",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.93942,
-      40.847973
-    ]
-  },
-  {
     "equipment_code": "EL617",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -849,14 +857,6 @@
     ]
   },
   {
-    "equipment_code": "EL296",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.975746,
-      40.751743
-    ]
-  },
-  {
     "equipment_code": "EL329",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -865,19 +865,11 @@
     ]
   },
   {
-    "equipment_code": "EL729X",
+    "equipment_code": "EL708",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.00655,
-      40.719204
-    ]
-  },
-  {
-    "equipment_code": "EL732",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.0067,
-      40.70914
+      -73.98722,
+      40.692314
     ]
   },
   {
@@ -913,11 +905,11 @@
     ]
   },
   {
-    "equipment_code": "EL520",
+    "equipment_code": "EL296",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.95452,
-      40.82141
+      -73.975746,
+      40.751743
     ]
   },
   {
@@ -953,6 +945,14 @@
     ]
   },
   {
+    "equipment_code": "EL771",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.89905,
+      40.664864
+    ]
+  },
+  {
     "equipment_code": "EL340",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -961,19 +961,19 @@
     ]
   },
   {
-    "equipment_code": "EL265",
+    "equipment_code": "EL732",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.95858,
-      40.76858
+      -74.0067,
+      40.70914
     ]
   },
   {
-    "equipment_code": "EL188",
+    "equipment_code": "EL123",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.901115,
-      40.862667
+      -73.93942,
+      40.847973
     ]
   },
   {
@@ -1009,19 +1009,27 @@
     ]
   },
   {
-    "equipment_code": "EL497",
+    "equipment_code": "EL731",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.754074,
-      40.60464
+      -74.01289,
+      40.70186
     ]
   },
   {
-    "equipment_code": "EL101",
+    "equipment_code": "EL431",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.92735,
-      40.818375
+      -73.78338,
+      40.712627
+    ]
+  },
+  {
+    "equipment_code": "EL354",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.97484,
+      40.58863
     ]
   },
   {
@@ -1049,27 +1057,11 @@
     ]
   },
   {
-    "equipment_code": "EL380",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.03131,
-      40.616093
-    ]
-  },
-  {
     "equipment_code": "EL778",
     "elevator_or_escalator": "Elevator",
     "coords": [
       -73.95027,
       40.71406
-    ]
-  },
-  {
-    "equipment_code": "EL721",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.006485,
-      40.70953
     ]
   },
   {
@@ -1086,14 +1078,6 @@
     "coords": [
       -73.94231,
       40.754337
-    ]
-  },
-  {
-    "equipment_code": "EL201",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.970924,
-      40.75833
     ]
   },
   {
@@ -1121,35 +1105,35 @@
     ]
   },
   {
-    "equipment_code": "EL227",
+    "equipment_code": "EL190",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.99343,
-      40.752125
+      -73.894104,
+      40.866096
     ]
   },
   {
-    "equipment_code": "EL464",
+    "equipment_code": "EL345",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.91724,
-      40.770996
+      -73.929855,
+      40.679478
     ]
   },
   {
-    "equipment_code": "EL127",
+    "equipment_code": "EL783",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.89301,
-      40.82389
+      -73.976326,
+      40.683334
     ]
   },
   {
-    "equipment_code": "EL134",
+    "equipment_code": "EL702",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.92568,
-      40.82782
+      -73.981606,
+      40.577652
     ]
   },
   {
@@ -1169,14 +1153,6 @@
     ]
   },
   {
-    "equipment_code": "EL423",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.8916,
-      40.74699
-    ]
-  },
-  {
     "equipment_code": "EL459",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -1193,43 +1169,43 @@
     ]
   },
   {
-    "equipment_code": "EL511",
+    "equipment_code": "EL204",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.9058,
-      40.849926
+      -73.97725,
+      40.751644
     ]
   },
   {
-    "equipment_code": "EL195",
+    "equipment_code": "EL138",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.891,
-      40.82057
+      -73.8675,
+      40.85658
     ]
   },
   {
-    "equipment_code": "EL22X",
+    "equipment_code": "EL707",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.01103,
-      40.710667
+      -73.987236,
+      40.69217
     ]
   },
   {
-    "equipment_code": "EL13X",
+    "equipment_code": "EL192",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.01219,
-      40.711834
+      -73.85748,
+      40.89358
     ]
   },
   {
-    "equipment_code": "EL102",
+    "equipment_code": "EL221",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.92722,
-      40.818394
+      -74.00265,
+      40.73993
     ]
   },
   {
@@ -1249,11 +1225,11 @@
     ]
   },
   {
-    "equipment_code": "EL214",
+    "equipment_code": "EL305",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.991325,
-      40.750404
+      -73.97796,
+      40.68456
     ]
   },
   {
@@ -1313,35 +1289,19 @@
     ]
   },
   {
-    "equipment_code": "EL440",
+    "equipment_code": "EL178",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.96482,
-      40.76391
+      -73.925285,
+      40.86114
     ]
   },
   {
-    "equipment_code": "EL486",
+    "equipment_code": "EL107",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.90516,
-      40.75254
-    ]
-  },
-  {
-    "equipment_code": "EL733X",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.0097,
-      40.710484
-    ]
-  },
-  {
-    "equipment_code": "EL370",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.98115,
-      40.688667
+      -73.93353,
+      40.849453
     ]
   },
   {
@@ -1350,6 +1310,14 @@
     "coords": [
       -73.97948,
       40.643017
+    ]
+  },
+  {
+    "equipment_code": "EL495X",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.83056,
+      40.66037
     ]
   },
   {
@@ -1369,22 +1337,6 @@
     ]
   },
   {
-    "equipment_code": "EL122",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.82736,
-      40.852676
-    ]
-  },
-  {
-    "equipment_code": "EL360",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.97509,
-      40.588806
-    ]
-  },
-  {
     "equipment_code": "EL739",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -1401,59 +1353,59 @@
     ]
   },
   {
-    "equipment_code": "EL403",
+    "equipment_code": "EL252",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.95336,
-      40.759422
+      -73.983696,
+      40.763702
     ]
   },
   {
-    "equipment_code": "EL495X",
+    "equipment_code": "EL512",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.83056,
-      40.66037
+      -73.84324,
+      40.839962
     ]
   },
   {
-    "equipment_code": "EL367",
+    "equipment_code": "EL715X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.97454,
-      40.58976
+      -74.009155,
+      40.710606
     ]
   },
   {
-    "equipment_code": "EL467",
+    "equipment_code": "EL124",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.91759,
-      40.770443
+      -73.93948,
+      40.84777
     ]
   },
   {
-    "equipment_code": "EL133",
+    "equipment_code": "EL220",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.926025,
-      40.827763
+      -73.99018,
+      40.734646
     ]
   },
   {
-    "equipment_code": "EL223",
+    "equipment_code": "EL360",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.002655,
-      40.739887
+      -73.97509,
+      40.588806
     ]
   },
   {
-    "equipment_code": "EL514",
+    "equipment_code": "EL501",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.842926,
-      40.8403
+      -73.88787,
+      40.872395
     ]
   },
   {
@@ -1465,27 +1417,27 @@
     ]
   },
   {
-    "equipment_code": "EL184",
+    "equipment_code": "EL430",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.90508,
-      40.87898
+      -73.93782,
+      40.748775
     ]
   },
   {
-    "equipment_code": "EL34X",
+    "equipment_code": "EL112",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.991165,
-      40.75095
+      -73.94012,
+      40.84097
     ]
   },
   {
-    "equipment_code": "EL129",
+    "equipment_code": "EL344",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.91804,
-      40.815845
+      -73.92983,
+      40.679485
     ]
   },
   {
@@ -1494,6 +1446,14 @@
     "coords": [
       -73.99307,
       40.697636
+    ]
+  },
+  {
+    "equipment_code": "EL232",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.98769,
+      40.755478
     ]
   },
   {
@@ -1513,11 +1473,11 @@
     ]
   },
   {
-    "equipment_code": "EL211",
+    "equipment_code": "EL325",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.988014,
-      40.749912
+      -74.00065,
+      40.71865
     ]
   },
   {
@@ -1537,11 +1497,11 @@
     ]
   },
   {
-    "equipment_code": "EL513",
+    "equipment_code": "EL611",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.84296,
-      40.83999
+      -73.997215,
+      40.737564
     ]
   },
   {
@@ -1577,51 +1537,27 @@
     ]
   },
   {
-    "equipment_code": "EL734X",
+    "equipment_code": "EL404",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.0097,
-      40.710484
+      -73.95339,
+      40.75922
     ]
   },
   {
-    "equipment_code": "EL414",
+    "equipment_code": "EL373",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.82893,
-      40.759884
+      -73.97948,
+      40.643017
     ]
   },
   {
-    "equipment_code": "EL381",
+    "equipment_code": "EL610",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.03127,
-      40.61607
-    ]
-  },
-  {
-    "equipment_code": "EL266",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.958664,
-      40.76867
-    ]
-  },
-  {
-    "equipment_code": "EL299",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.98688,
-      40.740536
-    ]
-  },
-  {
-    "equipment_code": "EL454",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.80949,
-      40.700092
+      -73.9974,
+      40.737495
     ]
   },
   {
@@ -1630,6 +1566,54 @@
     "coords": [
       -73.982475,
       40.767563
+    ]
+  },
+  {
+    "equipment_code": "EL780",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.95027,
+      40.71406
+    ]
+  },
+  {
+    "equipment_code": "EL188",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.901115,
+      40.862667
+    ]
+  },
+  {
+    "equipment_code": "EL332",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.9962,
+      40.725296
+    ]
+  },
+  {
+    "equipment_code": "EL507",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.91757,
+      40.839973
+    ]
+  },
+  {
+    "equipment_code": "EL281",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.98027,
+      40.765453
+    ]
+  },
+  {
+    "equipment_code": "EL406",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.942215,
+      40.75408
     ]
   },
   {
@@ -1681,14 +1665,6 @@
     ]
   },
   {
-    "equipment_code": "EL174",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.87424,
-      40.84163
-    ]
-  },
-  {
     "equipment_code": "EL773",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -1705,19 +1681,35 @@
     ]
   },
   {
-    "equipment_code": "EL173",
+    "equipment_code": "EL311",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.87414,
-      40.841682
+      -73.993164,
+      40.697628
     ]
   },
   {
-    "equipment_code": "EL780",
+    "equipment_code": "EL491X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.95027,
-      40.71406
+      -73.830795,
+      40.660427
+    ]
+  },
+  {
+    "equipment_code": "EL425",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.86939,
+      40.749313
+    ]
+  },
+  {
+    "equipment_code": "EL716",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.00916,
+      40.71062
     ]
   },
   {
@@ -1729,11 +1721,11 @@
     ]
   },
   {
-    "equipment_code": "EL408",
+    "equipment_code": "EL201",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.81672,
-      40.701923
+      -73.970924,
+      40.75833
     ]
   },
   {
@@ -1753,11 +1745,11 @@
     ]
   },
   {
-    "equipment_code": "EL311",
+    "equipment_code": "EL293",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.993164,
-      40.697628
+      -73.98078,
+      40.730743
     ]
   },
   {
@@ -1785,35 +1777,19 @@
     ]
   },
   {
+    "equipment_code": "EL618",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.99145,
+      40.750553
+    ]
+  },
+  {
     "equipment_code": "EL619",
     "elevator_or_escalator": "Elevator",
     "coords": [
       -73.986565,
       40.755985
-    ]
-  },
-  {
-    "equipment_code": "EL319",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.94772,
-      40.63257
-    ]
-  },
-  {
-    "equipment_code": "EL336",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.00932,
-      40.715588
-    ]
-  },
-  {
-    "equipment_code": "EL115",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.93324,
-      40.858562
     ]
   },
   {
@@ -1857,11 +1833,19 @@
     ]
   },
   {
-    "equipment_code": "EL124",
+    "equipment_code": "EL521",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.93948,
-      40.84777
+      -73.85967,
+      40.83336
+    ]
+  },
+  {
+    "equipment_code": "EL115",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.93324,
+      40.858562
     ]
   },
   {
@@ -1881,19 +1865,19 @@
     ]
   },
   {
-    "equipment_code": "EL757",
+    "equipment_code": "EL428",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.96423,
-      40.672066
+      -73.93781,
+      40.748768
     ]
   },
   {
-    "equipment_code": "EL309",
+    "equipment_code": "EL486",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.99279,
-      40.69441
+      -73.90516,
+      40.75254
     ]
   },
   {
@@ -1905,35 +1889,27 @@
     ]
   },
   {
-    "equipment_code": "EL431",
+    "equipment_code": "EL422",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.78338,
-      40.712627
+      -73.80767,
+      40.7004
     ]
   },
   {
-    "equipment_code": "EL107",
+    "equipment_code": "EL399",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.93353,
-      40.849453
+      -73.980965,
+      40.5759
     ]
   },
   {
-    "equipment_code": "EL614",
+    "equipment_code": "EL18X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.998886,
-      40.73824
-    ]
-  },
-  {
-    "equipment_code": "EL190",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.894104,
-      40.866096
+      -74.01103,
+      40.710667
     ]
   },
   {
@@ -1942,6 +1918,14 @@
     "coords": [
       -73.981285,
       40.68977
+    ]
+  },
+  {
+    "equipment_code": "EL256X",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.84382,
+      40.75401
     ]
   },
   {
@@ -1961,11 +1945,19 @@
     ]
   },
   {
-    "equipment_code": "EL404",
+    "equipment_code": "EL328",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.95339,
-      40.75922
+      -73.99566,
+      40.72509
+    ]
+  },
+  {
+    "equipment_code": "EL614",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.998886,
+      40.73824
     ]
   },
   {
@@ -1977,19 +1969,11 @@
     ]
   },
   {
-    "equipment_code": "EL335",
+    "equipment_code": "EL259",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.00104,
-      40.73146
-    ]
-  },
-  {
-    "equipment_code": "EL221",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.00265,
-      40.73993
+      -73.95856,
+      40.76849
     ]
   },
   {
@@ -2025,6 +2009,14 @@
     ]
   },
   {
+    "equipment_code": "EL426",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.869385,
+      40.749187
+    ]
+  },
+  {
     "equipment_code": "EL128",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -2041,11 +2033,19 @@
     ]
   },
   {
-    "equipment_code": "EL325",
+    "equipment_code": "EL150",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.00065,
-      40.71865
+      -73.91614,
+      40.867645
+    ]
+  },
+  {
+    "equipment_code": "EL134",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.92568,
+      40.82782
     ]
   },
   {
@@ -2057,19 +2057,19 @@
     ]
   },
   {
+    "equipment_code": "EL602",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.000885,
+      40.754982
+    ]
+  },
+  {
     "equipment_code": "EL339",
     "elevator_or_escalator": "Elevator",
     "coords": [
       -73.95577,
       40.681118
-    ]
-  },
-  {
-    "equipment_code": "EL344",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.92983,
-      40.679485
     ]
   },
   {
@@ -2081,11 +2081,11 @@
     ]
   },
   {
-    "equipment_code": "EL110",
+    "equipment_code": "EL729X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.93347,
-      40.84944
+      -74.00655,
+      40.719204
     ]
   },
   {
@@ -2097,6 +2097,14 @@
     ]
   },
   {
+    "equipment_code": "EL11X",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.01219,
+      40.711834
+    ]
+  },
+  {
     "equipment_code": "EL306",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -2105,43 +2113,19 @@
     ]
   },
   {
-    "equipment_code": "EL727X",
+    "equipment_code": "EL148",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.00901,
-      40.715504
+      -73.92123,
+      40.86791
     ]
   },
   {
-    "equipment_code": "EL374",
+    "equipment_code": "EL133",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.97943,
-      40.643265
-    ]
-  },
-  {
-    "equipment_code": "EL491X",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.830795,
-      40.660427
-    ]
-  },
-  {
-    "equipment_code": "EL604",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.98103,
-      40.764313
-    ]
-  },
-  {
-    "equipment_code": "EL603",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.000854,
-      40.754997
+      -73.926025,
+      40.827763
     ]
   },
   {
@@ -2153,27 +2137,19 @@
     ]
   },
   {
-    "equipment_code": "EL724X",
+    "equipment_code": "EL215",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.009155,
-      40.710026
+      -73.99075,
+      40.750538
     ]
   },
   {
-    "equipment_code": "EL178",
+    "equipment_code": "EL742",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.925285,
-      40.86114
-    ]
-  },
-  {
-    "equipment_code": "EL793",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.954155,
-      40.586895
+      -74.00391,
+      40.712627
     ]
   },
   {
@@ -2182,14 +2158,6 @@
     "coords": [
       -73.942215,
       40.75408
-    ]
-  },
-  {
-    "equipment_code": "EL753",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.010826,
-      40.63477
     ]
   },
   {
@@ -2209,19 +2177,11 @@
     ]
   },
   {
-    "equipment_code": "EL713",
+    "equipment_code": "EL208X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.011765,
-      40.71189
-    ]
-  },
-  {
-    "equipment_code": "EL430",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.93782,
-      40.748775
+      -73.98592,
+      40.762287
     ]
   },
   {
@@ -2233,27 +2193,11 @@
     ]
   },
   {
-    "equipment_code": "EL702",
+    "equipment_code": "EL292",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.981606,
-      40.577652
-    ]
-  },
-  {
-    "equipment_code": "EL112",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.94012,
-      40.84097
-    ]
-  },
-  {
-    "equipment_code": "EL707",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.987236,
-      40.69217
+      -73.98084,
+      40.730625
     ]
   },
   {
@@ -2273,11 +2217,11 @@
     ]
   },
   {
-    "equipment_code": "EL310",
+    "equipment_code": "EL423",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.993095,
-      40.69764
+      -73.8916,
+      40.74699
     ]
   },
   {
@@ -2289,19 +2233,19 @@
     ]
   },
   {
-    "equipment_code": "EL512",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.84324,
-      40.839962
-    ]
-  },
-  {
     "equipment_code": "EL262",
     "elevator_or_escalator": "Elevator",
     "coords": [
       -73.95882,
       40.768642
+    ]
+  },
+  {
+    "equipment_code": "EL793",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.954155,
+      40.586895
     ]
   },
   {
@@ -2313,19 +2257,19 @@
     ]
   },
   {
-    "equipment_code": "EL396",
+    "equipment_code": "EL22X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.91194,
-      40.699646
+      -74.01103,
+      40.710667
     ]
   },
   {
-    "equipment_code": "EL715X",
+    "equipment_code": "EL797",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.009155,
-      40.710606
+      -73.9723,
+      40.603798
     ]
   },
   {
@@ -2334,6 +2278,14 @@
     "coords": [
       -73.94564,
       40.746338
+    ]
+  },
+  {
+    "equipment_code": "EL408",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.81672,
+      40.701923
     ]
   },
   {
@@ -2353,11 +2305,11 @@
     ]
   },
   {
-    "equipment_code": "EL602",
+    "equipment_code": "EL446",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.000885,
-      40.754982
+      -73.94529,
+      40.746006
     ]
   },
   {
@@ -2374,6 +2326,14 @@
     "coords": [
       -73.93395,
       40.858868
+    ]
+  },
+  {
+    "equipment_code": "EL721",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.006485,
+      40.70953
     ]
   },
   {
@@ -2401,14 +2361,6 @@
     ]
   },
   {
-    "equipment_code": "EL612",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.99723,
-      40.737556
-    ]
-  },
-  {
     "equipment_code": "EL23X",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -2425,14 +2377,6 @@
     ]
   },
   {
-    "equipment_code": "EL331",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.9962,
-      40.725296
-    ]
-  },
-  {
     "equipment_code": "EL269",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -2441,11 +2385,35 @@
     ]
   },
   {
-    "equipment_code": "EL451",
+    "equipment_code": "EL381",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.828964,
-      40.720554
+      -74.03127,
+      40.61607
+    ]
+  },
+  {
+    "equipment_code": "EL331",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.9962,
+      40.725296
+    ]
+  },
+  {
+    "equipment_code": "EL122",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.82736,
+      40.852676
+    ]
+  },
+  {
+    "equipment_code": "EL299",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.98688,
+      40.740536
     ]
   },
   {
@@ -2457,14 +2425,6 @@
     ]
   },
   {
-    "equipment_code": "EL427",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.86935,
-      40.74918
-    ]
-  },
-  {
     "equipment_code": "EL726X",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -2473,43 +2433,11 @@
     ]
   },
   {
-    "equipment_code": "EL18X",
+    "equipment_code": "EL265",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.01103,
-      40.710667
-    ]
-  },
-  {
-    "equipment_code": "EL125",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.937096,
-      40.8043
-    ]
-  },
-  {
-    "equipment_code": "EL259",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.95856,
-      40.76849
-    ]
-  },
-  {
-    "equipment_code": "EL143",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.95262,
-      40.810757
-    ]
-  },
-  {
-    "equipment_code": "EL510",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.9058,
-      40.849926
+      -73.95858,
+      40.76858
     ]
   },
   {
@@ -2529,11 +2457,19 @@
     ]
   },
   {
-    "equipment_code": "EL11X",
+    "equipment_code": "EL184",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.01219,
-      40.711834
+      -73.90508,
+      40.87898
+    ]
+  },
+  {
+    "equipment_code": "EL709",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.98734,
+      40.692337
     ]
   },
   {
@@ -2545,19 +2481,27 @@
     ]
   },
   {
-    "equipment_code": "EL507",
+    "equipment_code": "EL341",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.91757,
-      40.839973
+      -73.87193,
+      40.675644
     ]
   },
   {
-    "equipment_code": "EL216",
+    "equipment_code": "EL727X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.99112,
-      40.750484
+      -74.00901,
+      40.715504
+    ]
+  },
+  {
+    "equipment_code": "EL282",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.98102,
+      40.7643
     ]
   },
   {
@@ -2569,11 +2513,19 @@
     ]
   },
   {
-    "equipment_code": "EL302",
+    "equipment_code": "EL13X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.97838,
-      40.684193
+      -74.01219,
+      40.711834
+    ]
+  },
+  {
+    "equipment_code": "EL129",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.91804,
+      40.815845
     ]
   },
   {
@@ -2601,43 +2553,43 @@
     ]
   },
   {
-    "equipment_code": "EL708",
+    "equipment_code": "EL437",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.98722,
-      40.692314
+      -73.84475,
+      40.72146
     ]
   },
   {
-    "equipment_code": "EL219",
+    "equipment_code": "EL319",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.99017,
-      40.734615
+      -73.94772,
+      40.63257
     ]
   },
   {
-    "equipment_code": "EL132",
+    "equipment_code": "EL163",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.925705,
-      40.827766
+      -73.887566,
+      40.87826
     ]
   },
   {
-    "equipment_code": "EL441",
+    "equipment_code": "EL174",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.96482,
-      40.76391
+      -73.87424,
+      40.84163
     ]
   },
   {
-    "equipment_code": "EL521",
+    "equipment_code": "EL199",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.85967,
-      40.83336
+      -73.84598,
+      40.870033
     ]
   },
   {
@@ -2646,14 +2598,6 @@
     "coords": [
       -73.96953,
       40.757294
-    ]
-  },
-  {
-    "equipment_code": "EL501",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.88787,
-      40.872395
     ]
   },
   {
@@ -2673,11 +2617,11 @@
     ]
   },
   {
-    "equipment_code": "EL718X",
+    "equipment_code": "EL514",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.0097,
-      40.710484
+      -73.842926,
+      40.8403
     ]
   },
   {
@@ -2697,19 +2641,19 @@
     ]
   },
   {
-    "equipment_code": "EL524",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.8846,
-      40.880104
-    ]
-  },
-  {
     "equipment_code": "EL481",
     "elevator_or_escalator": "Elevator",
     "coords": [
       -73.796394,
       40.590954
+    ]
+  },
+  {
+    "equipment_code": "EL223",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.002655,
+      40.739887
     ]
   },
   {
@@ -2721,11 +2665,11 @@
     ]
   },
   {
-    "equipment_code": "EL373",
+    "equipment_code": "EL414",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.97948,
-      40.643017
+      -73.82893,
+      40.759884
     ]
   },
   {
@@ -2745,11 +2689,11 @@
     ]
   },
   {
-    "equipment_code": "EL251",
+    "equipment_code": "EL307",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.980515,
-      40.762302
+      -73.97692,
+      40.68441
     ]
   },
   {
@@ -2777,19 +2721,27 @@
     ]
   },
   {
-    "equipment_code": "EL332",
+    "equipment_code": "EL511",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.9962,
-      40.725296
+      -73.9058,
+      40.849926
     ]
   },
   {
-    "equipment_code": "EL135",
+    "equipment_code": "EL499",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.925545,
-      40.82793
+      -73.83764,
+      40.580795
+    ]
+  },
+  {
+    "equipment_code": "EL396",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.91194,
+      40.699646
     ]
   },
   {
@@ -2801,11 +2753,27 @@
     ]
   },
   {
+    "equipment_code": "EL320",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.95015,
+      40.650864
+    ]
+  },
+  {
     "equipment_code": "EL108",
     "elevator_or_escalator": "Elevator",
     "coords": [
       -73.93349,
       40.849392
+    ]
+  },
+  {
+    "equipment_code": "EL713",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.011765,
+      40.71189
     ]
   },
   {
@@ -2825,19 +2793,35 @@
     ]
   },
   {
-    "equipment_code": "EL613",
+    "equipment_code": "EL730",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.99886,
-      40.73823
+      -74.012886,
+      40.701817
     ]
   },
   {
-    "equipment_code": "EL333",
+    "equipment_code": "EL395",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.00115,
-      40.73138
+      -73.94176,
+      40.7008
+    ]
+  },
+  {
+    "equipment_code": "EL400",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.848885,
+      40.75242
+    ]
+  },
+  {
+    "equipment_code": "EL380",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.03131,
+      40.616093
     ]
   },
   {
@@ -2846,14 +2830,6 @@
     "coords": [
       -73.90657,
       40.75329
-    ]
-  },
-  {
-    "equipment_code": "EL738",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.99688,
-      40.62579
     ]
   },
   {
@@ -2881,27 +2857,27 @@
     ]
   },
   {
-    "equipment_code": "EL281",
+    "equipment_code": "EL211",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.98027,
-      40.765453
+      -73.988014,
+      40.749912
     ]
   },
   {
-    "equipment_code": "EL706",
+    "equipment_code": "EL440",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.98751,
-      40.6923
+      -73.96482,
+      40.76391
     ]
   },
   {
-    "equipment_code": "EL400",
+    "equipment_code": "EL309",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.848885,
-      40.75242
+      -73.99279,
+      40.69441
     ]
   },
   {
@@ -2913,11 +2889,11 @@
     ]
   },
   {
-    "equipment_code": "EL422",
+    "equipment_code": "EL484",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.80767,
-      40.7004
+      -73.85216,
+      40.69379
     ]
   },
   {
@@ -2929,11 +2905,11 @@
     ]
   },
   {
-    "equipment_code": "EL399",
+    "equipment_code": "EL337",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.980965,
-      40.5759
+      -74.00932,
+      40.715588
     ]
   },
   {
@@ -2945,11 +2921,19 @@
     ]
   },
   {
-    "equipment_code": "EL150",
+    "equipment_code": "EL310",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.91614,
-      40.867645
+      -73.993095,
+      40.69764
+    ]
+  },
+  {
+    "equipment_code": "EL719",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.00781,
+      40.71021
     ]
   },
   {
@@ -2969,14 +2953,6 @@
     ]
   },
   {
-    "equipment_code": "EL610",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.9974,
-      40.737495
-    ]
-  },
-  {
     "equipment_code": "EL755",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -2985,35 +2961,43 @@
     ]
   },
   {
-    "equipment_code": "EL307",
+    "equipment_code": "EL522",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.97692,
-      40.68441
+      -73.86072,
+      40.833374
     ]
   },
   {
-    "equipment_code": "EL220",
+    "equipment_code": "EL615",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.99018,
-      40.734646
+      -73.99998,
+      40.73879
     ]
   },
   {
-    "equipment_code": "EL138",
+    "equipment_code": "EL195",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.8675,
-      40.85658
+      -73.891,
+      40.82057
     ]
   },
   {
-    "equipment_code": "EL417X",
+    "equipment_code": "EL336",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.90256,
-      40.745613
+      -74.00932,
+      40.715588
+    ]
+  },
+  {
+    "equipment_code": "EL604",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.98103,
+      40.764313
     ]
   },
   {
@@ -3041,19 +3025,19 @@
     ]
   },
   {
-    "equipment_code": "EL361",
+    "equipment_code": "EL432",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.97447,
-      40.589268
+      -73.78338,
+      40.712814
     ]
   },
   {
-    "equipment_code": "EL292",
+    "equipment_code": "EL34X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.98084,
-      40.730625
+      -73.991165,
+      40.75095
     ]
   },
   {
@@ -3065,11 +3049,11 @@
     ]
   },
   {
-    "equipment_code": "EL341",
+    "equipment_code": "EL111",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.87193,
-      40.675644
+      -73.94011,
+      40.840965
     ]
   },
   {
@@ -3094,6 +3078,14 @@
     "coords": [
       -73.99568,
       40.725082
+    ]
+  },
+  {
+    "equipment_code": "EL790X",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.23799,
+      40.53102
     ]
   },
   {
@@ -3137,6 +3129,22 @@
     ]
   },
   {
+    "equipment_code": "EL603",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.000854,
+      40.754997
+    ]
+  },
+  {
+    "equipment_code": "EL335",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.00104,
+      40.73146
+    ]
+  },
+  {
     "equipment_code": "EL607X",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -3145,11 +3153,11 @@
     ]
   },
   {
-    "equipment_code": "EL293",
+    "equipment_code": "EL343",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.98078,
-      40.730743
+      -73.87186,
+      40.675446
     ]
   },
   {
@@ -3166,14 +3174,6 @@
     "coords": [
       -73.97704,
       40.751995
-    ]
-  },
-  {
-    "equipment_code": "EL781",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.95027,
-      40.71406
     ]
   },
   {
@@ -3225,6 +3225,14 @@
     ]
   },
   {
+    "equipment_code": "EL734X",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.0097,
+      40.710484
+    ]
+  },
+  {
     "equipment_code": "EL490X",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -3249,19 +3257,19 @@
     ]
   },
   {
-    "equipment_code": "EL797",
+    "equipment_code": "EL424",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.9723,
-      40.603798
+      -73.81967,
+      40.70977
     ]
   },
   {
-    "equipment_code": "EL130",
+    "equipment_code": "EL733X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.91776,
-      40.81625
+      -74.0097,
+      40.710484
     ]
   },
   {
@@ -3273,11 +3281,11 @@
     ]
   },
   {
-    "equipment_code": "EL499",
+    "equipment_code": "EL420",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.83764,
-      40.580795
+      -73.891396,
+      40.74685
     ]
   },
   {
@@ -3289,27 +3297,27 @@
     ]
   },
   {
-    "equipment_code": "EL208X",
+    "equipment_code": "EL14X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.98592,
-      40.762287
+      -74.01103,
+      40.710667
     ]
   },
   {
-    "equipment_code": "EL252",
+    "equipment_code": "EL714X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.983696,
-      40.763702
+      -74.00919,
+      40.71018
     ]
   },
   {
-    "equipment_code": "EL198",
+    "equipment_code": "EL403",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.84603,
-      40.86987
+      -73.95336,
+      40.759422
     ]
   },
   {
@@ -3334,14 +3342,6 @@
     "coords": [
       -73.972305,
       40.603733
-    ]
-  },
-  {
-    "equipment_code": "EL790X",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.23799,
-      40.53102
     ]
   },
   {
@@ -3393,27 +3393,11 @@
     ]
   },
   {
-    "equipment_code": "EL611",
+    "equipment_code": "EL117",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.997215,
-      40.737564
-    ]
-  },
-  {
-    "equipment_code": "EL426",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.869385,
-      40.749187
-    ]
-  },
-  {
-    "equipment_code": "EL783",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.976326,
-      40.683334
+      -73.93734,
+      40.852825
     ]
   },
   {
@@ -3425,11 +3409,11 @@
     ]
   },
   {
-    "equipment_code": "EL709",
+    "equipment_code": "EL374",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.98734,
-      40.692337
+      -73.97943,
+      40.643265
     ]
   },
   {
@@ -3457,6 +3441,14 @@
     ]
   },
   {
+    "equipment_code": "EL277",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.98249,
+      40.767624
+    ]
+  },
+  {
     "equipment_code": "EL291X",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -3473,11 +3465,11 @@
     ]
   },
   {
-    "equipment_code": "EL155",
+    "equipment_code": "EL612",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.915596,
-      40.867073
+      -73.99723,
+      40.737556
     ]
   },
   {
@@ -3513,19 +3505,11 @@
     ]
   },
   {
-    "equipment_code": "EL785",
+    "equipment_code": "EL143",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.94056,
-      40.712048
-    ]
-  },
-  {
-    "equipment_code": "EL204",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.97725,
-      40.751644
+      -73.95262,
+      40.810757
     ]
   },
   {
@@ -3537,27 +3521,11 @@
     ]
   },
   {
-    "equipment_code": "EL277",
+    "equipment_code": "EL454",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.98249,
-      40.767624
-    ]
-  },
-  {
-    "equipment_code": "EL731",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.01289,
-      40.70186
-    ]
-  },
-  {
-    "equipment_code": "EL232",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.98769,
-      40.755478
+      -73.80949,
+      40.700092
     ]
   },
   {
@@ -3569,27 +3537,27 @@
     ]
   },
   {
-    "equipment_code": "EL147",
+    "equipment_code": "EL738",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.91642,
-      40.864727
+      -73.99688,
+      40.62579
     ]
   },
   {
-    "equipment_code": "EL337",
+    "equipment_code": "EL524",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.00932,
-      40.715588
+      -73.8846,
+      40.880104
     ]
   },
   {
-    "equipment_code": "EL618",
+    "equipment_code": "EL135",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.99145,
-      40.750553
+      -73.925545,
+      40.82793
     ]
   },
   {
@@ -3601,19 +3569,27 @@
     ]
   },
   {
-    "equipment_code": "EL743",
+    "equipment_code": "EL753",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.0039,
-      40.712627
+      -74.010826,
+      40.63477
     ]
   },
   {
-    "equipment_code": "EL746",
+    "equipment_code": "EL102",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.02848,
-      40.622566
+      -73.92722,
+      40.818394
+    ]
+  },
+  {
+    "equipment_code": "EL302",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.97838,
+      40.684193
     ]
   },
   {
@@ -3641,11 +3617,19 @@
     ]
   },
   {
-    "equipment_code": "EL397",
+    "equipment_code": "EL155",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.91194,
-      40.699646
+      -73.915596,
+      40.867073
+    ]
+  },
+  {
+    "equipment_code": "EL441",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.96482,
+      40.76391
     ]
   },
   {
@@ -3657,19 +3641,19 @@
     ]
   },
   {
+    "equipment_code": "EL363",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.99553,
+      40.647842
+    ]
+  },
+  {
     "equipment_code": "EL469",
     "elevator_or_escalator": "Elevator",
     "coords": [
       -73.945595,
       40.74641
-    ]
-  },
-  {
-    "equipment_code": "EL446",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.94529,
-      40.746006
     ]
   },
   {
@@ -3745,22 +3729,6 @@
     ]
   },
   {
-    "equipment_code": "EL439",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.84436,
-      40.721687
-    ]
-  },
-  {
-    "equipment_code": "EL420",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.891396,
-      40.74685
-    ]
-  },
-  {
     "equipment_code": "EL411",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -3769,19 +3737,19 @@
     ]
   },
   {
-    "equipment_code": "EL716",
+    "equipment_code": "EL266",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.00916,
-      40.71062
+      -73.958664,
+      40.76867
     ]
   },
   {
-    "equipment_code": "EL199",
+    "equipment_code": "EL137",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.84598,
-      40.870033
+      -73.86773,
+      40.856598
     ]
   },
   {
@@ -3793,19 +3761,43 @@
     ]
   },
   {
-    "equipment_code": "EL316",
+    "equipment_code": "EL451",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -74.00488,
-      40.712616
+      -73.828964,
+      40.720554
     ]
   },
   {
-    "equipment_code": "EL484",
+    "equipment_code": "EL439",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.85216,
-      40.69379
+      -73.84436,
+      40.721687
+    ]
+  },
+  {
+    "equipment_code": "EL227",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.99343,
+      40.752125
+    ]
+  },
+  {
+    "equipment_code": "EL417X",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.90256,
+      40.745613
+    ]
+  },
+  {
+    "equipment_code": "EL465",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.91761,
+      40.770184
     ]
   },
   {
@@ -3814,6 +3806,14 @@
     "coords": [
       -73.957184,
       40.819
+    ]
+  },
+  {
+    "equipment_code": "EL718X",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.0097,
+      40.710484
     ]
   },
   {
