@@ -3,6 +3,8 @@ export interface AlertData {
   text: string;
   color: string;
   type: string;
+  url?: string | null;
+  link_text?: string | null;
 }
 
 export interface AlertBannerProps {

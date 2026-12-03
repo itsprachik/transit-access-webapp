@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 import { Alert, Collapse } from "@mui/material";
+import OpenInNewIcon from "@mui/icons-material/OpenInNew";
 import { AlertBannerProps } from "@/types/alerts";
 
 const severityStyles: Record<string, object> = {
@@ -66,6 +67,35 @@ const AlertBanner: React.FC<AlertBannerProps> = ({
                 }}
               >
                 {alert.text}
+                {alert.url && (
+                  <>
+                    {" "}
+                    <a
+                      href={alert.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{
+                        color: "inherit",
+                        textDecoration: "underline",
+                        fontWeight: 600,
+                        marginLeft: "4px",
+                      }}
+                    >
+                      {alert.link_text || "More info"}
+                      {/* inline style (not sx) so it wins over the Alert's own
+                          ".MuiSvgIcon-root" size rule; vertical-align nudges it down
+                          to sit on the same line as the surrounding text */}
+                      <OpenInNewIcon
+                        style={{
+                          width: "0.5em",
+                          height: "0.5em",
+                          verticalAlign: "-2px",
+                          marginLeft: "2px",
+                        }}
+                      />
+                    </a>
+                  </>
+                )}
               </Alert>
             </Collapse>
           ),

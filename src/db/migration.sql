@@ -58,12 +58,14 @@ CREATE TABLE elevators (
 );
 
 CREATE TABLE alerts (
-  id       SERIAL PRIMARY KEY,
-  severity TEXT,
-  text     TEXT NOT NULL,
-  color    TEXT,
-  type     TEXT,
-  active   BOOLEAN DEFAULT true
+  id        SERIAL PRIMARY KEY,
+  severity  TEXT,
+  text      TEXT NOT NULL,
+  color     TEXT,
+  type      TEXT,
+  url       TEXT,
+  link_text TEXT,
+  active    BOOLEAN DEFAULT true
 );
 
 -- complex_id is comma-separated (one alert can span multiple complexes)

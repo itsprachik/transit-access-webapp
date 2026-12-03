@@ -109,6 +109,8 @@ async function seedAlerts() {
       text: a.text,
       color: a.color,
       type: a.type,
+      url: a.url ?? null,
+      link_text: a.link_text ?? null,
       active: true,
     }));
 
