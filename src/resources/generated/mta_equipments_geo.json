@@ -625,11 +625,11 @@
     ]
   },
   {
-    "equipment_code": "EL520",
+    "equipment_code": "EL404",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.95452,
-      40.82141
+      -73.95339,
+      40.75922
     ]
   },
   {
@@ -729,14 +729,6 @@
     ]
   },
   {
-    "equipment_code": "EL601",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -74.00087,
-      40.755
-    ]
-  },
-  {
     "equipment_code": "EL189",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -753,11 +745,11 @@
     ]
   },
   {
-    "equipment_code": "EL202",
+    "equipment_code": "EL435",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.97097,
-      40.758823
+      -73.83038,
+      40.714073
     ]
   },
   {
@@ -833,14 +825,6 @@
     ]
   },
   {
-    "equipment_code": "EL296",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.975746,
-      40.751743
-    ]
-  },
-  {
     "equipment_code": "EL329",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -849,11 +833,11 @@
     ]
   },
   {
-    "equipment_code": "EL404",
+    "equipment_code": "EL493X",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.95339,
-      40.75922
+      -73.83054,
+      40.660595
     ]
   },
   {
@@ -897,11 +881,35 @@
     ]
   },
   {
-    "equipment_code": "EL435",
+    "equipment_code": "EL296",
     "elevator_or_escalator": "Elevator",
     "coords": [
-      -73.83038,
-      40.714073
+      -73.975746,
+      40.751743
+    ]
+  },
+  {
+    "equipment_code": "EL520",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.95452,
+      40.82141
+    ]
+  },
+  {
+    "equipment_code": "EL601",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -74.00087,
+      40.755
+    ]
+  },
+  {
+    "equipment_code": "EL202",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.97097,
+      40.758823
     ]
   },
   {
@@ -942,14 +950,6 @@
     "coords": [
       -73.901115,
       40.862667
-    ]
-  },
-  {
-    "equipment_code": "EL493X",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.83054,
-      40.660595
     ]
   },
   {
