@@ -3221,7 +3221,7 @@
     "equipmenttype": "ES",
     "serving": "downtown platform to mezzanine for Madison Ave & 53 St exit",
     "ADA": "N",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "Downtown platform to mezzanine for 53 St & Madison Ave exit.",
     "linesservedbyelevator": "E/F",
