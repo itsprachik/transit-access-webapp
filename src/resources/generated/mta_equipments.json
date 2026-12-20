@@ -8471,7 +8471,7 @@
     "equipmenttype": "EL",
     "serving": "East of Main St & Roosevelt Ave to Manhattan-bound platform.",
     "ADA": "Y",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "East of Main St & Roosevelt Ave to Manhattan-bound platform.",
     "linesservedbyelevator": "7",
