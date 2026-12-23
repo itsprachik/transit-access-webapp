@@ -2457,14 +2457,6 @@
     ]
   },
   {
-    "equipment_code": "EL331",
-    "elevator_or_escalator": "Elevator",
-    "coords": [
-      -73.9962,
-      40.725296
-    ]
-  },
-  {
     "equipment_code": "EL269",
     "elevator_or_escalator": "Elevator",
     "coords": [
@@ -2478,6 +2470,14 @@
     "coords": [
       -73.926025,
       40.827763
+    ]
+  },
+  {
+    "equipment_code": "EL331",
+    "elevator_or_escalator": "Elevator",
+    "coords": [
+      -73.9962,
+      40.725296
     ]
   },
   {
