@@ -11978,7 +11978,7 @@
     "equipmenttype": "ES",
     "serving": "intermediate mezzanine to upper mezzanine for Lexington Ave & 63 St exit",
     "ADA": "N",
-    "isactive": "N",
+    "isactive": "Y",
     "nonNYCT": "N",
     "shortdescription": "Intermediate mezzanine to upper mezzanine for 63 St & Lexington Ave exit.",
     "linesservedbyelevator": "F/M",
