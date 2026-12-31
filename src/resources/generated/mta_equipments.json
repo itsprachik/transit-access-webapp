@@ -4740,7 +4740,7 @@
     "elevatorsgtfsstopid": "710/G14",
     "elevatormrn": "267/454",
     "stationcomplexid": "616",
-    "nextadanorth": "261, E, F, M, R / 451, 7",
+    "nextadanorth": "261, E, F / 264, M, R / 451, 7",
     "nextadasouth": "221, F / 273, E, M, R / 456, 7",
     "redundant": 0,
     "busconnections": "Q32, Q33, Q47, Q49, Q53 SBS, Q70 SBS/Q18, Q47, Q60 (Q47 goes to LaGuardia Airport)/Q18, Q47, Q60 (Q47 goes to LaGuardia Airport)./Q18, Q47, Q60 (Q47 goes to LaGuardia Airport),",
@@ -4761,7 +4761,7 @@
     "elevatorsgtfsstopid": "710/G14",
     "elevatormrn": "267/454",
     "stationcomplexid": "616",
-    "nextadanorth": "261, E, F, M, R / 451, 7",
+    "nextadanorth": "261, E, F / 264, M, R / 451, 7",
     "nextadasouth": "221, F / 273, E, M, R / 456, 7",
     "redundant": 0,
     "busconnections": "Q32, Q33, Q47, Q49, Q53 SBS, Q70 SBS/Q18, Q47, Q60 (Q47 goes to LaGuardia Airport)/Q18, Q47, Q60 (Q47 goes to LaGuardia Airport)./Q18, Q47, Q60 (Q47 goes to LaGuardia Airport),",
@@ -9847,7 +9847,7 @@
     "nextadasouth": "285, G",
     "redundant": 0,
     "busconnections": "B24, B32, B43, B62",
-    "alternativeroute": "If you are on the mezzanine: Use elevator to take a Queens-bound G to Court Sq. Then, stay on train or transfer across the platform for a Brooklyn-bound G to Church Av. If you are on the platform: Take a Brooklyn-bound G to Church Av and use elevators to transfer to a Queens-bound G to Greenpoint Av.\n<a href=\"https://new.mta.info/document/143426\" target=\"_blank\" rel=\"noopener noreferrer\">See alternatives during modernization work.</a>\n"
+    "alternativeroute": "If you are on the mezzanine: Take a Queens-bound G to Court Sq. Then, stay on train or transfer across the platform for a Brooklyn-bound G to Church Av. If you are on the platform: Take a Brooklyn-bound G to Metropolitan Av and transfer to a Queens-bound G to Greenpoint Av.\n<a href=\"https://new.mta.info/document/143426\" target=\"_blank\" rel=\"noopener noreferrer\">See alternatives during modernization work.</a>"
   },
   {
     "station": "Greenpoint Av",
@@ -9868,7 +9868,7 @@
     "nextadasouth": "285, G",
     "redundant": 0,
     "busconnections": "B24, B32, B43, B62",
-    "alternativeroute": "If you are on the mezzanine:  \nExit the station and take a Long Island City-bound B62 bus (Manhattan Av and Greenpoint Av) to Jackson Av and Thomson Av and proceed to Court Sq station.\nIf you are on the platform:  \nTake a Queens-bound G to Court Sq. Then, stay on train or transfer across the platform for a Brooklyn-bound G to Greenpoint Av. \n<a href=\"https://new.mta.info/document/143426\" target=\"_blank\" rel=\"noopener noreferrer\">See alternatives during modernization work.</a>\n"
+    "alternativeroute": "If you are on the mezzanine:  \nExit the station and take a Long Island City-bound B62 bus (Manhattan Av and Greenpoint Av) to 21 St and 44 Dr and proceed to Court Sq station.\nIf you are on the platform:  \nTake a Queens-bound G to Court Sq. Then, stay on train or transfer across the platform for a Brooklyn-bound G to Greenpoint Av. \n<a href=\"https://new.mta.info/document/143426\" target=\"_blank\" rel=\"noopener noreferrer\">See alternatives during modernization work.</a>"
   },
   {
     "station": "Greenpoint Av",
@@ -9889,7 +9889,7 @@
     "nextadasouth": "285, G",
     "redundant": 0,
     "busconnections": "B24, B32, B43, B62",
-    "alternativeroute": "If you are on the street:  \n\nTake a Long Island City-bound B62 bus (Manhattan Av and Greenpoint Av) to Jackson Av and Thomson Av and proceed to Court Sq station.  \n\nOr, \n\nTake a Downtown Brooklyn-bound B62 bus (Manhattan Av and Greenpoint Av) to Jay St and Willoughby St for Jay St - MetroTech A/C/F/R station. Then, use elevators to take a Coney Island-bound F to Church Av F/G station. \n\nIf you are on the mezzanine:  \n\nSee a station agent to re-enter through the faregate and use elevator to take a Queens-bound G to Court Sq. Then, stay on train or transfer across the platform for a Brooklyn -bound G to Greenpoint Av.\n\n\n<a href=\"https://new.mta.info/document/143426\" target=\"_blank\" rel=\"noopener noreferrer\">See alternatives during modernization work.</a>\n"
+    "alternativeroute": "If you are on the street:  \n\nTake a Long Island City-bound B62 bus (Manhattan Av and Greenpoint Av) to 21 St and 44 Dr and proceed to Court Sq station.  \n\nOr, \n\nTake a Downtown Brooklyn-bound B62 bus (Manhattan Av and Greenpoint Av) to Jay St and Willoughby St for Jay St - MetroTech A/C/F/R station. Then, use elevators to take a Coney Island-bound F to Church Av F/G station. \n\nIf you are on the mezzanine:  \n\nSee a station agent to re-enter through the faregate and use elevator to take a Queens-bound G to Court Sq. Then, take a Brooklyn-bound B62 (at 21 St and 44 Dr) to Manhattan Av and Greenpoint Av.\n\n\n<a href=\"https://new.mta.info/document/143426\" target=\"_blank\" rel=\"noopener noreferrer\">See alternatives during modernization work.</a>"
   },
   {
     "station": "Gun Hill Rd",
@@ -10515,7 +10515,7 @@
     "elevatorsgtfsstopid": "710/G14",
     "elevatormrn": "267/454",
     "stationcomplexid": "616",
-    "nextadanorth": "261, E, F, M, R",
+    "nextadanorth": "261, E, F / 264, M, R",
     "nextadasouth": "221, F / 273, E, M, R",
     "redundant": 0,
     "busconnections": "Q18, Q47, Q60 (Q47 goes to LaGuardia Airport)/Q18, Q47, Q60 (Q47 goes to LaGuardia Airport)./Q18, Q47, Q60 (Q47 goes to LaGuardia Airport),",
@@ -10536,7 +10536,7 @@
     "elevatorsgtfsstopid": "710/G14",
     "elevatormrn": "267/454",
     "stationcomplexid": "616",
-    "nextadanorth": "261, E, F, M, R",
+    "nextadanorth": "261, E, F / 264, M, R",
     "nextadasouth": "221, F / 273, E, M, R",
     "redundant": 0,
     "busconnections": "Q18, Q47, Q60 (Q47 goes to LaGuardia Airport)/Q18, Q47, Q60 (Q47 goes to LaGuardia Airport)./Q18, Q47, Q60 (Q47 goes to LaGuardia Airport),",
