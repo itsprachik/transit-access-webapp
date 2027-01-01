@@ -12983,6 +12983,96 @@
         ]
       },
       "id": "425354e37fb666087e70947f72e05751"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "isRedundant": "0",
+        "elevatorgtfsstopid": "G11",
+        "route": "M/R",
+        "complexID": "264",
+        "stationID": "264",
+        "system": "nyc_mta",
+        "elevatorno": "EL803",
+        "linesServed": "M/R",
+        "directionLabel": "Manhattan-bound",
+        "title": "Woodhaven Blvd",
+        "image": "https://wheresthedamnelevator.com/assets/images/newyork/mta/Woodhaven-Blvd_EL803.jpg",
+        "alternativeRoute": "If you are in the mezzanine: Take a Forest Hills-bound M or R to Forest Hills-71 Av. Then, transfer to a Manhattan-bound M or R.  \n\nIf you are on the platform: Take a Manhattan-bound M or R to Jackson Heights-Roosevelt Av. Then, transfer to a Forest Hills-bound M or R to Woodhaven Blvd.  ",
+        "ada": "1",
+        "isBroken": "",
+        "isStreet": "",
+        "shortdescription": "Mezzanine to Manhattan-bound platform",
+        "description_custom": "This elevator gets you from the main station mezzanine to Manhattan-bound M/R trains"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.869229,
+          40.733005999999996
+        ]
+      },
+      "id": "39782612d5ebdd1469617e8488d26e4f"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "isRedundant": "0",
+        "elevatorgtfsstopid": "G11",
+        "route": "M/R",
+        "complexID": "264",
+        "stationID": "264",
+        "system": "nyc_mta",
+        "elevatorno": "EL802",
+        "linesServed": "M/R",
+        "directionLabel": "Hills-bound",
+        "title": "Woodhaven Blvd",
+        "image": "https://wheresthedamnelevator.com/assets/images/newyork/mta/Woodhaven-Blvd_EL802.jpg",
+        "alternativeRoute": "If you are in the mezzanine: Take a Manhattan-bound M or R to Jackson Heights-Roosevelt Av. Then, transfer to a Forest Hills-bound M or R.  \n\nIf you are on the platform: Take a Forest Hills-bound M or R to Forest Hills-71 Av. Then, transfer to a Manhattan-bound M or R to Woodhaven Blvd.  ",
+        "ada": "1",
+        "isBroken": "",
+        "isStreet": "",
+        "shortdescription": "Mezzanine to Forest Hills-bound platform",
+        "description_custom": "This elevator gets you from the main station mezzanine to Hills-bound M/R trains"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.869229,
+          40.732906
+        ]
+      },
+      "id": "fdd3e4f7cfde6c17bc74debe6c25fcd6"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "isRedundant": "0",
+        "elevatorgtfsstopid": "G11",
+        "route": "M/R",
+        "complexID": "264",
+        "stationID": "264",
+        "system": "nyc_mta",
+        "elevatorno": "EL801",
+        "linesServed": "M/R",
+        "directionLabel": "eastbound",
+        "title": "Woodhaven Blvd",
+        "image": "https://wheresthedamnelevator.com/assets/images/newyork/mta/Woodhaven-Blvd_EL801.jpg",
+        "alternativeRoute": "If you are on the street: Take a South Jamaica or Jamaica LIRR-bound Q60 bus to Queens Blvd/71 Av for the Forest Hills-71 Av station.  \n\nIf you are in the mezzanine: Take a Forest Hills-bound M or R to Forest Hills-71 Av. Then, take a Midtown East-bound Q60 bus to Queens Blvd/59 Av.",
+        "ada": "1",
+        "isBroken": "",
+        "isStreet": "true",
+        "shortdescription": "Street (south side of Queens Blvd) to mezzanine",
+        "description_custom": "This elevator gets you from the street to the main station mezzanine"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.86932900000001,
+          40.733106
+        ]
+      },
+      "id": "b8e228a193fd52a341cff37f451ad90a"
     }
   ],
   "type": "FeatureCollection"

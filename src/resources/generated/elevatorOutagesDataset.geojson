@@ -6390,6 +6390,51 @@
         ],
         "type": "Point"
       }
+    },
+    {
+      "type": "Feature",
+      "id": "EL803",
+      "properties": {
+        "elevatorno": "EL803",
+        "isBroken": false
+      },
+      "geometry": {
+        "coordinates": [
+          -73.869229,
+          40.733005999999996
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "EL802",
+      "properties": {
+        "elevatorno": "EL802",
+        "isBroken": false
+      },
+      "geometry": {
+        "coordinates": [
+          -73.869229,
+          40.732906
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "EL801",
+      "properties": {
+        "elevatorno": "EL801",
+        "isBroken": false
+      },
+      "geometry": {
+        "coordinates": [
+          -73.86932900000001,
+          40.733106
+        ],
+        "type": "Point"
+      }
     }
   ],
   "type": "FeatureCollection"

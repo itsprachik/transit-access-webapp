@@ -4877,6 +4877,29 @@
         "ada": "1",
         "side": "left"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -73.86932900000001,
+            40.733106
+          ],
+          [
+            -73.869229,
+            40.733106
+          ]
+        ]
+      },
+      "properties": {
+        "complex_id": "264",
+        "elevator_no": "EL801",
+        "station_name": "Woodhaven Blvd",
+        "ada": "1",
+        "side": "left"
+      }
     }
   ]
 }
